@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Answer tables: numeric columns right-aligned with tabular figures (see lib/tables.ts). */
+.answer-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.answer-table .nowrap {
+  white-space: nowrap;
+}
+.answer-table tbody tr:nth-child(even) {
+  background-color: var(--color-slate-50);
+}
+.answer-table tr.total-row {
+  background-color: var(--color-teal-50);
+  border-top: 2px solid var(--color-slate-300);
+  font-weight: 600;
+  color: var(--color-slate-950);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

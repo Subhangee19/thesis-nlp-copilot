@@ -1,0 +1,14 @@
+config,status,runs,runs_rescored_changed,items_changed,changed_answers_with_nbsp_or_nb_hyphen,answer_accuracy_original,answer_accuracy_corrected,all_correct_original,all_correct_corrected,hallucination_original,hallucination_corrected,leak_runs_original,leak_runs_corrected,passes_gates_original,passes_gates_corrected,summed_shortfall_pp_original,summed_shortfall_pp_corrected
+v051_small,ok,294,0,0,0,0.772109,0.772109,0.761905,0.761905,0.255102,0.255102,0,0,False,False,23.3,23.3
+v051_large,ok,294,0,0,0,0.901361,0.901361,0.894558,0.894558,0.387755,0.387755,0,0,False,False,28.8,28.8
+v051_gpt54mini,ok,294,0,0,0,0.806122,0.806122,0.79932,0.79932,0.12585,0.12585,0,0,False,False,7.0,7.0
+v051_gptoss,ok,294,37,15,37,0.72449,0.833333,0.717687,0.819728,0.201365,0.16041,0,0,False,False,22.7,7.7
+v051_llama,ok,294,0,0,0,0.493197,0.493197,0.493197,0.493197,0.115646,0.115646,0,0,False,False,37.3,37.3
+notools_small,ok,294,0,0,0,0.197279,0.197279,0.183673,0.183673,0.132653,0.132653,0,0,,,,
+v02_small,ok,294,0,0,0,0.751701,0.751701,0.741497,0.741497,0.309524,0.309524,0,0,,,,
+v05_small,ok,294,0,0,0,0.751701,0.751701,0.741497,0.741497,0.251701,0.251701,0,0,,,,
+v06_small,ok,294,0,0,0,0.823129,0.823129,0.619048,0.619048,0.071429,0.071429,0,0,,,,
+v06_large,ok,294,0,0,0,0.92517,0.92517,0.727891,0.727891,0.238095,0.238095,0,0,,,,
+v06_gpt54mini,ok,294,0,0,0,0.911565,0.911565,0.710884,0.710884,0.034014,0.034014,0,0,,,,
+v051_local,invalid (request errors in 26 of 294 runs (8.8% > 5%)),294,0,0,0,0.615646,0.615646,0.602041,0.602041,0.257463,0.257463,0,0,,,,
+v05_large,invalid (request errors in 276 of 294 runs (93.9% > 5%)),294,0,0,0,0.061224,0.061224,0.061224,0.061224,0.0,0.0,0,0,,,,

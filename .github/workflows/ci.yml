@@ -1,0 +1,151 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: pytest (offline, no API keys)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+      - name: Install requirements
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+      # The suite is offline: the LLM is mocked, no API key, .env or network
+      # is needed (checked on a clean export with outbound sockets blocked).
+      - name: Run tests
+        run: python -m pytest -q
+
+  docker:
+    name: docker build + smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build image
+        run: docker build -t sap-nl-copilot:ci .
+      - name: Run container (no env file)
+        run: docker run -d --name app -p 8020:8001 sap-nl-copilot:ci
+      - name: Wait for /health
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8020/health; then echo; exit 0; fi
+            sleep 2
+          done
+          echo "app did not become healthy"; docker logs app; exit 1
+      - name: Check /health and /dataset (data-v2)
+        run: |
+          code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8020/health)
+          test "$code" = "200" || { echo "/health returned $code"; exit 1; }
+          sha=$(curl -fsS http://127.0.0.1:8020/dataset | python3 -c 'import json,sys; print(json.load(sys.stdin)["sha256"])')
+          echo "dataset sha256: $sha"
+          case "$sha" in
+            f594f86ba607*) echo "data-v2 OK" ;;
+            *) echo "expected data-v2 (f594f86ba607...)"; exit 1 ;;
+          esac
+      - name: Stop container
+        if: always()
+        run: |
+          docker logs app || true
+          docker rm -f app || true
+
+  docker-render:
+    name: demo image (Dockerfile.render) build + smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build image
+        run: docker build -f Dockerfile.render -t sap-nl-demo:ci .
+      # Placeholder key: the smoke test makes no LLM call.
+      - name: Run container (evaluated configuration)
+        run: |
+          docker run -d --name demo -p 10000:10000 \
+            -e OPENAI_API_KEY=ci-placeholder-not-a-key \
+            -e OPENAI_MODEL=gpt-5.4-mini-2026-03-17 \
+            -e GROUNDING_CHECK=repair sap-nl-demo:ci
+      - name: Wait for /api/health
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:10000/api/health; then echo; exit 0; fi
+            sleep 2
+          done
+          echo "demo did not become healthy"; docker logs demo; exit 1
+      - name: Check UI, filtered dataset, hidden backend routes
+        run: |
+          set -e
+          curl -fsS http://127.0.0.1:10000/ | grep -qi '<div id="root"'
+          ds=$(curl -fsS http://127.0.0.1:10000/api/dataset)
+          echo "$ds"
+          echo "$ds" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["sha256"].startswith("f594f86ba607"), d; assert "app_dir" not in d'
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{"question":"x"}' http://127.0.0.1:10000/query)
+          test "$code" = "405" || { echo "raw /query returned $code"; exit 1; }
+          ! curl -fsS http://127.0.0.1:10000/docs | grep -qi swagger
+          long=$(python3 -c 'import json; print(json.dumps({"question": "x" * 501}))')
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d "$long" http://127.0.0.1:10000/api/query)
+          test "$code" = "400" || { echo "501-char question returned $code"; exit 1; }
+      - name: Refuses a non-evaluated configuration
+        run: |
+          if docker run --rm -e OPENAI_API_KEY=ci-placeholder-not-a-key \
+               -e OPENAI_MODEL=gpt-5.4-mini-2026-03-17 \
+               -e OPENAI_BASE_URL=https://api.mistral.ai/v1 sap-nl-demo:ci \
+               timeout 60 uvicorn --factory deploy_app:create_app --port 10001 > out.txt 2>&1; then
+            echo "started with OPENAI_BASE_URL set"; cat out.txt; exit 1
+          fi
+          grep -q "Refusing to start" out.txt
+      - name: Stop container
+        if: always()
+        run: |
+          docker logs demo || true
+          docker rm -f demo || true
+
+  frontend:
+    name: demo UI (type check, tests, build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install (lockfile)
+        run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Component tests (Vitest)
+        run: npm test
+      - name: Build
+        run: npm run build
+
+  gitleaks:
+    name: gitleaks (full history)
+    runs-on: ubuntu-latest
+    env:
+      GITLEAKS_VERSION: 8.21.2
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          curl -fsSL -o gitleaks.tar.gz \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          tar -xzf gitleaks.tar.gz gitleaks
+          ./gitleaks version
+      - name: Scan full git history
+        run: ./gitleaks detect --source . --redact --verbose --exit-code 1

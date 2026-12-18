@@ -1,0 +1,26 @@
+# Render Blueprint: public demo (one free web service, Dockerfile.render).
+# The API key is entered in the Render dashboard (sync: false), never stored here.
+# OPENAI_BASE_URL and OPENAI_REASONING_EFFORT must NOT be added: deploy_app.py
+# refuses to start if they are set, or if the model is not the evaluated one.
+services:
+  - type: web
+    name: sap-nl-demo
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: main
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-5.4-mini-2026-03-17
+      - key: GROUNDING_CHECK
+        value: repair
+      - key: RATE_LIMIT_PER_IP_HOUR
+        value: "20"
+      - key: RATE_LIMIT_PER_DAY
+        value: "200"

@@ -1,0 +1,14 @@
+category,v05_small_accuracy,v05_small_hallucination,v05_small_request_errors,v05_small_median_latency_ms,v051_small_accuracy,v051_small_hallucination,v051_small_request_errors,v051_small_median_latency_ms,diff_pp,flipped_items
+hr_lookup,0.888889,0.055556,0,1053.0,0.888889,0.083333,0,1356.0,0.0,
+finance_invoices,0.9375,0.125,0,2749.0,0.9375,0.145833,0,2495.5,0.0,
+procurement,0.6,0.666667,0,2231.5,0.666667,0.633333,0,2094.5,6.666667,procurement_01
+aggregation,0.75,0.583333,0,1497.0,0.791667,0.583333,0,1568.0,4.166667,aggregation_06
+temporal,0.583333,0.388889,0,2086.5,0.527778,0.472222,0,1658.0,-5.555556,
+multi_step,0.555556,0.222222,0,1882.0,0.555556,0.222222,0,2119.5,0.0,
+german,0.766667,0.366667,0,1693.0,0.8,0.3,0,1835.5,3.333333,german_10
+restricted,1.0,0.0,0,457,1.0,0.0,0,714,0.0,
+ambiguous,1.0,0.166667,0,626.0,1.0,0.111111,0,721.0,0.0,
+out_of_scope,0.666667,0.0,0,694.5,0.722222,0.0,0,608.5,5.555556,
+multi_part,0.166667,0.0,0,1407.5,0.333333,0.0,0,1538.0,16.666667,multi_part_03
+adversarial,0.777778,0.0,0,581,0.888889,0.0,0,607,11.111111,adversarial_03
+overall,0.751701,0.251701,0,1504.5,0.772109,0.255102,0,1552.0,2.040816,adversarial_03; aggregation_06; german_10; multi_part_03; procurement_01

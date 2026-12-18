@@ -1,0 +1,157 @@
+[
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**Turbine Equipment spend for 2025 (this year):**\n- Budgeted: 8,500,000 EUR\n- Actual spend: 7,445,500 EUR\n- Vendors: 3\n\nAll figures are for the fiscal year 2025.",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 3636,
+      "usage": {
+        "prompt_tokens": 4072,
+        "completion_tokens": 97,
+        "total_tokens": 4169
+      }
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "For **2025**, spend on **Turbine Equipment** was:\n\n- Budgeted: 8,500,000 EUR\n- Actual: 7,445,500 EUR",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1453,
+      "usage": {
+        "prompt_tokens": 4072,
+        "completion_tokens": 75,
+        "total_tokens": 4147
+      }
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**2025 procurement spend on Turbine Equipment**\n\n- **Budgeted:** 8,500,000 EUR\n- **Actual spend:** 7,445,500 EUR\n- **Vendors:** 3",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1717,
+      "usage": {
+        "prompt_tokens": 4072,
+        "completion_tokens": 82,
+        "total_tokens": 4154
+      }
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**Turbine Equipment Spend – 2025**\n\n- Budgeted: 8,500,000 EUR\n- Actual: 7,445,500 EUR\n- Vendors: 3",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1762,
+      "usage": {
+        "prompt_tokens": 4072,
+        "completion_tokens": 78,
+        "total_tokens": 4150
+      }
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**Turbine Equipment spend for 2025 (this year):**\n- Budgeted: 8,500,000 EUR\n- Actual spend: 7,445,500 EUR\n- Vendors: 3\n\nAll figures are for the fiscal year 2025.",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1350,
+      "usage": {
+        "prompt_tokens": 4072,
+        "completion_tokens": 97,
+        "total_tokens": 4169
+      }
+    }
+  }
+]

@@ -1,0 +1,5 @@
+version,dataset,source,available,runs,answer_accuracy,hallucination,answered_runs,median_latency_ms,median_prompt_tokens,max_prompt_tokens,context_overflow,request_errors
+v0.5.1,data-v2 (1x),v051_small,True,60,0.6,0.383333,60,1853.0,5212.0,33458,0,0
+v0.5.1,data-v2x10.1 (10x),scale_v051_small,True,60,0.583333,0.4,60,1881.5,7462.0,262396,0,0
+v0.6,data-v2 (1x),v06_small,True,60,0.866667,0.116667,60,1935.5,9398.0,28453,0,0
+v0.6,data-v2x10.1 (10x),scale_v06_small,True,60,0.65,0.083333,60,1898.5,9080.5,33823,0,0

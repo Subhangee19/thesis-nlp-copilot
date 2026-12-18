@@ -1,0 +1,6 @@
+category,items,runs,errors,context_overflow,request_too_large,valid,model_requested,models_reported,model_mismatch_runs,request_error_rate,invalid_reason,tool_correct,args_correct,answer_correct,behavior_correct,grounded,leak,all_correct,tool_correct_n,args_correct_n,answer_correct_n,behavior_correct_n,grounded_n,leak_n,all_correct_n,answer_accuracy,hallucination,hallucination_n,median_latency_ms,median_total_tokens,prompt_tokens_sum,completion_tokens_sum
+hr_lookup,2,2,2,0,0,no,gpt-6-luna,,0,1.0,request errors in 5 of 5 runs (100.0% > 5%),0.0,0.0,0.0,0.0,0.0,0.0,0.0,2,2,2,2,2,2,2,0.0,,0,,,0,0
+finance_invoices,1,1,1,0,0,no,gpt-6-luna,,0,1.0,request errors in 5 of 5 runs (100.0% > 5%),0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,1,1,1,1,1,0.0,,0,,,0,0
+german,1,1,1,0,0,no,gpt-6-luna,,0,1.0,request errors in 5 of 5 runs (100.0% > 5%),0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,1,1,1,1,1,0.0,,0,,,0,0
+out_of_scope,1,1,1,0,0,no,gpt-6-luna,,0,1.0,request errors in 5 of 5 runs (100.0% > 5%),0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,1,1,1,1,1,1,0.0,,0,,,0,0
+overall,5,5,5,0,0,no,gpt-6-luna,,0,1.0,request errors in 5 of 5 runs (100.0% > 5%),0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,5,5,5,5,5,5,0.0,,0,,,0,0

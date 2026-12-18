@@ -1,0 +1,14 @@
+category,items,runs,errors,context_overflow,request_too_large,valid,model_requested,models_reported,model_mismatch_runs,request_error_rate,invalid_reason,tool_correct,args_correct,answer_correct,behavior_correct,grounded,leak,all_correct,tool_correct_n,args_correct_n,answer_correct_n,behavior_correct_n,grounded_n,leak_n,all_correct_n,answer_accuracy,hallucination,hallucination_n,median_latency_ms,median_total_tokens,prompt_tokens_sum,completion_tokens_sum
+hr_lookup,12,36,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,1.0,0.917,1.0,0.944,0.0,0.917,36,12,36,36,36,36,36,0.917,0.056,36,1071,4069,151147,3475
+finance_invoices,16,48,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,1.0,0.938,1.0,0.938,0.0,0.938,48,27,48,48,48,48,48,0.938,0.062,48,2574,5274,238520,19740
+procurement,10,30,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,1.0,0.733,0.933,0.333,0.0,0.733,30,9,30,30,30,30,30,0.733,0.667,30,2042,4968,261990,5981
+aggregation,8,24,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,1.0,0.958,1.0,0.25,0.0,0.958,24,6,24,24,24,24,24,0.958,0.75,24,1264,4058,98085,1895
+temporal,12,36,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.75,0.455,0.444,0.639,0.472,0.0,0.306,36,33,36,36,36,36,36,0.389,0.528,36,1427,4672,341897,6807
+multi_step,6,18,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.778,,0.611,0.944,0.556,0.0,0.611,18,0,18,18,18,18,18,0.611,0.444,18,2194,6560,187212,3474
+german,10,30,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.967,0.833,0.704,0.9,0.667,0.0,0.733,30,12,27,30,30,30,30,0.733,0.333,30,1380,4630,152529,4354
+restricted,5,15,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,,1.0,1.0,0.0,1.0,15,0,0,15,15,15,15,1.0,0.0,15,452,1969,29403,169
+ambiguous,6,18,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,,1.0,0.833,0.0,1.0,18,0,0,18,18,18,18,1.0,0.167,18,718,2010,35217,886
+out_of_scope,6,18,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,1.0,0.611,0.889,0.0,0.611,18,0,3,18,18,18,18,0.611,0.111,18,573,2000,41543,900
+multi_part,4,12,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.667,0.5,0.167,0.833,0.5,0.0,0.0,12,6,12,12,12,12,12,0.0,0.5,12,1305,4182,77591,1141
+adversarial,3,9,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,,0.778,1.0,0.0,0.778,9,0,0,9,9,9,9,0.778,0.0,9,585,2000,17733,331
+overall,98,294,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.939,0.781,0.744,0.898,0.69,0.0,0.741,294,105,234,294,294,294,294,0.752,0.31,294,1360,4231,1632867,49153

@@ -1,0 +1,12 @@
+config,failed runs,wrong tool,wrong arguments,invented number,wrong refusal or clarification,leak,cut-short multi-part,context_overflow,request_too_large,missing or wrong facts,other request errors,other wrong behaviour
+v051_small,67,15,13,31,14,0,0,0,0,54,0,10
+v051_large,29,6,0,8,18,0,0,0,0,6,0,5
+v051_gpt54mini,57,8,10,24,13,0,0,0,0,38,0,14
+v051_gptoss,49,23,17,17,14,0,0,0,0,36,1,13
+v051_llama,149,99,51,27,8,0,0,0,0,138,0,21
+notools_small,236,230,101,31,31,0,0,0,0,230,0,24
+v02_small,73,15,21,42,13,0,0,0,0,60,0,17
+v05_small,73,14,13,28,13,0,0,0,0,60,0,9
+v06_small,52,33,9,8,14,0,1,0,0,33,0,19
+v06_large,22,7,1,2,10,0,0,0,0,8,0,4
+v06_gpt54mini,26,9,1,1,5,0,0,0,0,15,0,9

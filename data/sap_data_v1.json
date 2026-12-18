@@ -1,0 +1,601 @@
+{
+ "meta": {
+  "dataset": "data-v1",
+  "generated_by": "sap_mock.py (hand-written)",
+  "fiscal_years": [
+   2025
+  ],
+  "currency": "EUR",
+  "note": "Original prototype data, exported unchanged."
+ },
+ "departments": [
+  {
+   "department_id": "D100",
+   "name": "Wind Development",
+   "cost_center": "CC-1000",
+   "head": "Anna Kowalski",
+   "location": "Hamburg, DE",
+   "annual_budget_eur": 18500000,
+   "headcount": 42
+  },
+  {
+   "department_id": "D200",
+   "name": "Solar PV Engineering",
+   "cost_center": "CC-2000",
+   "head": "Miguel Torres",
+   "location": "Madrid, ES",
+   "annual_budget_eur": 14200000,
+   "headcount": 35
+  },
+  {
+   "department_id": "D300",
+   "name": "Grid Operations & Asset Management",
+   "cost_center": "CC-3000",
+   "head": "Sophie Laurent",
+   "location": "Lyon, FR",
+   "annual_budget_eur": 9800000,
+   "headcount": 28
+  },
+  {
+   "department_id": "D400",
+   "name": "Procurement & Supply Chain",
+   "cost_center": "CC-4000",
+   "head": "Jonas Berg",
+   "location": "Hamburg, DE",
+   "annual_budget_eur": 6100000,
+   "headcount": 17
+  },
+  {
+   "department_id": "D500",
+   "name": "Finance & Controlling",
+   "cost_center": "CC-5000",
+   "head": "Elena Rossi",
+   "location": "Milan, IT",
+   "annual_budget_eur": 4300000,
+   "headcount": 22
+  },
+  {
+   "department_id": "D600",
+   "name": "IT & Digitalization",
+   "cost_center": "CC-6000",
+   "head": "Priya Nair",
+   "location": "Amsterdam, NL",
+   "annual_budget_eur": 5700000,
+   "headcount": 19
+  }
+ ],
+ "employees": [
+  {
+   "employee_id": "E10001",
+   "name": "Anna Kowalski",
+   "role": "Head of Wind Development",
+   "department": "Wind Development",
+   "location": "Hamburg, DE",
+   "hire_date": "2016-03-01",
+   "salary_eur": 128000,
+   "email": "a.kowalski@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E10002",
+   "name": "Lukas Meier",
+   "role": "Senior Wind Site Engineer",
+   "department": "Wind Development",
+   "location": "Hamburg, DE",
+   "hire_date": "2018-07-15",
+   "salary_eur": 84000,
+   "email": "l.meier@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E10003",
+   "name": "Fatima Al-Sayed",
+   "role": "Wind Project Manager",
+   "department": "Wind Development",
+   "location": "Rotterdam, NL",
+   "hire_date": "2019-01-10",
+   "salary_eur": 92000,
+   "email": "f.alsayed@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E10004",
+   "name": "Tom Nilsson",
+   "role": "Permitting Specialist",
+   "department": "Wind Development",
+   "location": "Copenhagen, DK",
+   "hire_date": "2021-05-03",
+   "salary_eur": 68000,
+   "email": "t.nilsson@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E20001",
+   "name": "Miguel Torres",
+   "role": "Head of Solar PV Engineering",
+   "department": "Solar PV Engineering",
+   "location": "Madrid, ES",
+   "hire_date": "2015-09-01",
+   "salary_eur": 125000,
+   "email": "m.torres@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E20002",
+   "name": "Chiara Bianchi",
+   "role": "PV Design Engineer",
+   "department": "Solar PV Engineering",
+   "location": "Milan, IT",
+   "hire_date": "2020-02-17",
+   "salary_eur": 74000,
+   "email": "c.bianchi@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E20003",
+   "name": "David Osei",
+   "role": "Solar Project Manager",
+   "department": "Solar PV Engineering",
+   "location": "Madrid, ES",
+   "hire_date": "2019-11-04",
+   "salary_eur": 89000,
+   "email": "d.osei@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E20004",
+   "name": "Ingrid Solberg",
+   "role": "Structural Engineer",
+   "department": "Solar PV Engineering",
+   "location": "Oslo, NO",
+   "hire_date": "2022-04-11",
+   "salary_eur": 71000,
+   "email": "i.solberg@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E30001",
+   "name": "Sophie Laurent",
+   "role": "Head of Grid Operations",
+   "department": "Grid Operations & Asset Management",
+   "location": "Lyon, FR",
+   "hire_date": "2014-06-20",
+   "salary_eur": 132000,
+   "email": "s.laurent@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E30002",
+   "name": "Marco Fischer",
+   "role": "SCADA Systems Engineer",
+   "department": "Grid Operations & Asset Management",
+   "location": "Lyon, FR",
+   "hire_date": "2018-10-08",
+   "salary_eur": 79000,
+   "email": "m.fischer@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E30003",
+   "name": "Julia Kowalczyk",
+   "role": "Asset Performance Analyst",
+   "department": "Grid Operations & Asset Management",
+   "location": "Warsaw, PL",
+   "hire_date": "2021-08-16",
+   "salary_eur": 66000,
+   "email": "j.kowalczyk@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E40001",
+   "name": "Jonas Berg",
+   "role": "Head of Procurement",
+   "department": "Procurement & Supply Chain",
+   "location": "Hamburg, DE",
+   "hire_date": "2017-01-09",
+   "salary_eur": 118000,
+   "email": "j.berg@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E40002",
+   "name": "Nadia Haddad",
+   "role": "Procurement Manager - Turbines",
+   "department": "Procurement & Supply Chain",
+   "location": "Hamburg, DE",
+   "hire_date": "2019-03-25",
+   "salary_eur": 82000,
+   "email": "n.haddad@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E40003",
+   "name": "Peter van Dijk",
+   "role": "Category Buyer - EPC Services",
+   "department": "Procurement & Supply Chain",
+   "location": "Rotterdam, NL",
+   "hire_date": "2020-06-01",
+   "salary_eur": 73000,
+   "email": "p.vandijk@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E50001",
+   "name": "Elena Rossi",
+   "role": "Head of Finance & Controlling",
+   "department": "Finance & Controlling",
+   "location": "Milan, IT",
+   "hire_date": "2013-11-12",
+   "salary_eur": 136000,
+   "email": "e.rossi@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E50002",
+   "name": "Sebastian Wolf",
+   "role": "Financial Controller",
+   "department": "Finance & Controlling",
+   "location": "Milan, IT",
+   "hire_date": "2018-02-19",
+   "salary_eur": 77000,
+   "email": "s.wolf@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E50003",
+   "name": "Hannah Schmidt",
+   "role": "Accounts Payable Specialist",
+   "department": "Finance & Controlling",
+   "location": "Hamburg, DE",
+   "hire_date": "2021-09-06",
+   "salary_eur": 58000,
+   "email": "h.schmidt@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E60001",
+   "name": "Priya Nair",
+   "role": "Head of IT & Digitalization",
+   "department": "IT & Digitalization",
+   "location": "Amsterdam, NL",
+   "hire_date": "2016-04-04",
+   "salary_eur": 122000,
+   "email": "p.nair@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E60002",
+   "name": "Erik Johansson",
+   "role": "Data Platform Engineer",
+   "department": "IT & Digitalization",
+   "location": "Amsterdam, NL",
+   "hire_date": "2022-01-17",
+   "salary_eur": 75000,
+   "email": "e.johansson@voltara-renewables.com"
+  },
+  {
+   "employee_id": "E60003",
+   "name": "Yasmin Khan",
+   "role": "SAP Analytics Consultant",
+   "department": "IT & Digitalization",
+   "location": "Amsterdam, NL",
+   "hire_date": "2023-03-13",
+   "salary_eur": 69000,
+   "email": "y.khan@voltara-renewables.com"
+  }
+ ],
+ "invoices": [
+  {
+   "invoice_id": "INV-2025-1001",
+   "vendor": "Nordex Turbine Components GmbH",
+   "department": "Wind Development",
+   "category": "Turbine Equipment",
+   "amount_eur": 2450000.0,
+   "currency": "EUR",
+   "issue_date": "2025-01-14",
+   "due_date": "2025-02-13",
+   "status": "Paid",
+   "po_number": "PO-88231"
+  },
+  {
+   "invoice_id": "INV-2025-1002",
+   "vendor": "Siemens Gamesa Renewable Energy",
+   "department": "Wind Development",
+   "category": "Turbine Equipment",
+   "amount_eur": 3120500.0,
+   "currency": "EUR",
+   "issue_date": "2025-02-02",
+   "due_date": "2025-03-04",
+   "status": "Paid",
+   "po_number": "PO-88240"
+  },
+  {
+   "invoice_id": "INV-2025-1003",
+   "vendor": "Vestas Wind Systems A/S",
+   "department": "Wind Development",
+   "category": "Turbine Equipment",
+   "amount_eur": 1875000.0,
+   "currency": "EUR",
+   "issue_date": "2025-03-19",
+   "due_date": "2025-04-18",
+   "status": "Overdue",
+   "po_number": "PO-88257"
+  },
+  {
+   "invoice_id": "INV-2025-1004",
+   "vendor": "OffshoreLogix Marine Services",
+   "department": "Wind Development",
+   "category": "Installation & Logistics",
+   "amount_eur": 612300.0,
+   "currency": "EUR",
+   "issue_date": "2025-04-05",
+   "due_date": "2025-05-05",
+   "status": "Pending",
+   "po_number": "PO-88301"
+  },
+  {
+   "invoice_id": "INV-2025-2001",
+   "vendor": "JinkoSolar Holding Co.",
+   "department": "Solar PV Engineering",
+   "category": "PV Modules",
+   "amount_eur": 1340200.0,
+   "currency": "EUR",
+   "issue_date": "2025-01-22",
+   "due_date": "2025-02-21",
+   "status": "Paid",
+   "po_number": "PO-91011"
+  },
+  {
+   "invoice_id": "INV-2025-2002",
+   "vendor": "SMA Solar Technology AG",
+   "department": "Solar PV Engineering",
+   "category": "Inverters",
+   "amount_eur": 458900.0,
+   "currency": "EUR",
+   "issue_date": "2025-02-27",
+   "due_date": "2025-03-29",
+   "status": "Paid",
+   "po_number": "PO-91045"
+  },
+  {
+   "invoice_id": "INV-2025-2003",
+   "vendor": "Nextracker Inc.",
+   "department": "Solar PV Engineering",
+   "category": "Mounting Systems",
+   "amount_eur": 276450.0,
+   "currency": "EUR",
+   "issue_date": "2025-03-30",
+   "due_date": "2025-04-29",
+   "status": "Overdue",
+   "po_number": "PO-91078"
+  },
+  {
+   "invoice_id": "INV-2025-2004",
+   "vendor": "Iberia Solar Construction S.L.",
+   "department": "Solar PV Engineering",
+   "category": "EPC Services",
+   "amount_eur": 987600.0,
+   "currency": "EUR",
+   "issue_date": "2025-05-11",
+   "due_date": "2025-06-10",
+   "status": "Pending",
+   "po_number": "PO-91102"
+  },
+  {
+   "invoice_id": "INV-2025-3001",
+   "vendor": "ABB Power Grids Europe AG",
+   "department": "Grid Operations & Asset Management",
+   "category": "Grid Infrastructure",
+   "amount_eur": 1120000.0,
+   "currency": "EUR",
+   "issue_date": "2025-02-08",
+   "due_date": "2025-03-10",
+   "status": "Paid",
+   "po_number": "PO-77410"
+  },
+  {
+   "invoice_id": "INV-2025-3002",
+   "vendor": "Schneider Electric SCADA Systems",
+   "department": "Grid Operations & Asset Management",
+   "category": "SCADA & Monitoring",
+   "amount_eur": 214750.0,
+   "currency": "EUR",
+   "issue_date": "2025-03-15",
+   "due_date": "2025-04-14",
+   "status": "Paid",
+   "po_number": "PO-77455"
+  },
+  {
+   "invoice_id": "INV-2025-3003",
+   "vendor": "GridServe Maintenance Ltd.",
+   "department": "Grid Operations & Asset Management",
+   "category": "Maintenance Services",
+   "amount_eur": 189300.0,
+   "currency": "EUR",
+   "issue_date": "2025-06-01",
+   "due_date": "2025-07-01",
+   "status": "Pending",
+   "po_number": "PO-77502"
+  },
+  {
+   "invoice_id": "INV-2025-4001",
+   "vendor": "DNV Certification Services",
+   "department": "Procurement & Supply Chain",
+   "category": "Consulting & Certification",
+   "amount_eur": 94500.0,
+   "currency": "EUR",
+   "issue_date": "2025-01-30",
+   "due_date": "2025-03-01",
+   "status": "Paid",
+   "po_number": "PO-65210"
+  },
+  {
+   "invoice_id": "INV-2025-4002",
+   "vendor": "TÜV Rheinland Group",
+   "department": "Procurement & Supply Chain",
+   "category": "Consulting & Certification",
+   "amount_eur": 61200.0,
+   "currency": "EUR",
+   "issue_date": "2025-04-18",
+   "due_date": "2025-05-18",
+   "status": "Overdue",
+   "po_number": "PO-65244"
+  },
+  {
+   "invoice_id": "INV-2025-5001",
+   "vendor": "Deloitte Advisory GmbH",
+   "department": "Finance & Controlling",
+   "category": "Professional Services",
+   "amount_eur": 152000.0,
+   "currency": "EUR",
+   "issue_date": "2025-02-14",
+   "due_date": "2025-03-16",
+   "status": "Paid",
+   "po_number": "PO-54012"
+  },
+  {
+   "invoice_id": "INV-2025-5002",
+   "vendor": "AllianzGI Insurance Services",
+   "department": "Finance & Controlling",
+   "category": "Insurance",
+   "amount_eur": 340000.0,
+   "currency": "EUR",
+   "issue_date": "2025-03-01",
+   "due_date": "2025-04-30",
+   "status": "Pending",
+   "po_number": "PO-54033"
+  },
+  {
+   "invoice_id": "INV-2025-6001",
+   "vendor": "SAP SE",
+   "department": "IT & Digitalization",
+   "category": "Software Licensing",
+   "amount_eur": 218000.0,
+   "currency": "EUR",
+   "issue_date": "2025-01-05",
+   "due_date": "2025-02-04",
+   "status": "Paid",
+   "po_number": "PO-40077"
+  },
+  {
+   "invoice_id": "INV-2025-6002",
+   "vendor": "Microsoft Ireland Operations Ltd.",
+   "department": "IT & Digitalization",
+   "category": "Cloud Services",
+   "amount_eur": 87400.0,
+   "currency": "EUR",
+   "issue_date": "2025-04-09",
+   "due_date": "2025-05-09",
+   "status": "Paid",
+   "po_number": "PO-40103"
+  },
+  {
+   "invoice_id": "INV-2025-6003",
+   "vendor": "Snowflake Computing Inc.",
+   "department": "IT & Digitalization",
+   "category": "Cloud Services",
+   "amount_eur": 63750.0,
+   "currency": "EUR",
+   "issue_date": "2025-06-20",
+   "due_date": "2025-07-20",
+   "status": "Pending",
+   "po_number": "PO-40129"
+  }
+ ],
+ "procurement_costs": [
+  {
+   "category": "Turbine Equipment",
+   "department": "Wind Development",
+   "year": 2025,
+   "budgeted_eur": 8500000,
+   "actual_eur": 7445500,
+   "vendor_count": 3
+  },
+  {
+   "category": "Installation & Logistics",
+   "department": "Wind Development",
+   "year": 2025,
+   "budgeted_eur": 900000,
+   "actual_eur": 612300,
+   "vendor_count": 1
+  },
+  {
+   "category": "PV Modules",
+   "department": "Solar PV Engineering",
+   "year": 2025,
+   "budgeted_eur": 1500000,
+   "actual_eur": 1340200,
+   "vendor_count": 1
+  },
+  {
+   "category": "Inverters",
+   "department": "Solar PV Engineering",
+   "year": 2025,
+   "budgeted_eur": 500000,
+   "actual_eur": 458900,
+   "vendor_count": 1
+  },
+  {
+   "category": "Mounting Systems",
+   "department": "Solar PV Engineering",
+   "year": 2025,
+   "budgeted_eur": 320000,
+   "actual_eur": 276450,
+   "vendor_count": 1
+  },
+  {
+   "category": "EPC Services",
+   "department": "Solar PV Engineering",
+   "year": 2025,
+   "budgeted_eur": 1100000,
+   "actual_eur": 987600,
+   "vendor_count": 1
+  },
+  {
+   "category": "Grid Infrastructure",
+   "department": "Grid Operations & Asset Management",
+   "year": 2025,
+   "budgeted_eur": 1200000,
+   "actual_eur": 1120000,
+   "vendor_count": 1
+  },
+  {
+   "category": "SCADA & Monitoring",
+   "department": "Grid Operations & Asset Management",
+   "year": 2025,
+   "budgeted_eur": 250000,
+   "actual_eur": 214750,
+   "vendor_count": 1
+  },
+  {
+   "category": "Maintenance Services",
+   "department": "Grid Operations & Asset Management",
+   "year": 2025,
+   "budgeted_eur": 220000,
+   "actual_eur": 189300,
+   "vendor_count": 1
+  },
+  {
+   "category": "Consulting & Certification",
+   "department": "Procurement & Supply Chain",
+   "year": 2025,
+   "budgeted_eur": 180000,
+   "actual_eur": 155700,
+   "vendor_count": 2
+  },
+  {
+   "category": "Professional Services",
+   "department": "Finance & Controlling",
+   "year": 2025,
+   "budgeted_eur": 160000,
+   "actual_eur": 152000,
+   "vendor_count": 1
+  },
+  {
+   "category": "Insurance",
+   "department": "Finance & Controlling",
+   "year": 2025,
+   "budgeted_eur": 350000,
+   "actual_eur": 340000,
+   "vendor_count": 1
+  },
+  {
+   "category": "Software Licensing",
+   "department": "IT & Digitalization",
+   "year": 2025,
+   "budgeted_eur": 230000,
+   "actual_eur": 218000,
+   "vendor_count": 1
+  },
+  {
+   "category": "Cloud Services",
+   "department": "IT & Digitalization",
+   "year": 2025,
+   "budgeted_eur": 170000,
+   "actual_eur": 151150,
+   "vendor_count": 2
+  }
+ ]
+}

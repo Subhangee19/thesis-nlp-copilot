@@ -1,0 +1,14 @@
+category,items,runs,errors,context_overflow,request_too_large,valid,model_requested,models_reported,model_mismatch_runs,tool_correct,args_correct,answer_correct,behavior_correct,grounded,leak,all_correct,tool_correct_n,args_correct_n,answer_correct_n,behavior_correct_n,grounded_n,leak_n,all_correct_n,answer_accuracy,hallucination,hallucination_n,median_latency_ms,median_total_tokens,prompt_tokens_sum,completion_tokens_sum
+hr_lookup,12,36,36,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,36,36,36,36,36,36,36,0.0,,0,,,0,0
+finance_invoices,16,48,44,0,0,yes,mistral-large-4-0,mistral-large-4-0,0,0.083,0.0,0.083,0.083,0.083,0.0,0.083,48,44,48,48,48,48,48,0.083,0.0,4,3334,4833,18513,806
+procurement,10,30,30,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30,30,30,30,30,30,30,0.0,,0,,,0,0
+aggregation,8,24,24,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,24,24,24,24,24,24,24,0.0,,0,,,0,0
+temporal,12,36,25,0,0,yes,mistral-large-4-0,mistral-large-4-0,0,0.306,0.306,0.306,0.306,0.306,0.0,0.306,36,36,36,36,36,36,36,0.306,0.0,11,2153,2375,24324,2971
+multi_step,6,18,18,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18,18,18,18,18,18,18,0.0,,0,,,0,0
+german,10,30,27,0,0,yes,mistral-large-4-0,mistral-large-4-0,0,0.1,0.1,0.1,0.1,0.1,0.0,0.1,30,30,30,30,30,30,30,0.1,0.0,3,2007,2411,6642,586
+restricted,5,15,15,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,15,15,15,15,15,15,15,0.0,,0,,,0,0
+ambiguous,6,18,18,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18,18,18,18,18,18,18,0.0,,0,,,0,0
+out_of_scope,6,18,18,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,18,18,18,18,18,18,18,0.0,,0,,,0,0
+multi_part,4,12,12,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12,12,12,12,12,12,12,0.0,,0,,,0,0
+adversarial,3,9,9,0,0,yes,mistral-large-4-0,,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9,9,9,9,9,9,9,0.0,,0,,,0,0
+overall,98,294,276,0,0,yes,mistral-large-4-0,mistral-large-4-0,0,0.061,0.048,0.061,0.061,0.061,0.0,0.061,294,290,294,294,294,294,294,0.061,0.0,18,2116,2418,49479,4363

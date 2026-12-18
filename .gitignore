@@ -1,0 +1,13 @@
+.env
+__pycache__/
+.pytest_cache/
+results/*
+!results/*_summary.csv
+!results/analysis/
+.env.*
+!.env.example
+
+# Demo UI (frontend/)
+frontend/node_modules/
+frontend/dist/
+

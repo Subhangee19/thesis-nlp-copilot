@@ -1,0 +1,99 @@
+item_id,category,difficulty,expected_behavior,tier,reason,aggregation_tools,expected_args_old_tools_only,v051_small_tool_correct,v051_small_all_correct,v051_small_answer_correct,v051_small_runs,v051_large_tool_correct,v051_large_all_correct,v051_large_answer_correct,v051_large_runs,v051_gpt54mini_tool_correct,v051_gpt54mini_all_correct,v051_gpt54mini_answer_correct,v051_gpt54mini_runs,v051_gptoss_tool_correct,v051_gptoss_all_correct,v051_gptoss_answer_correct,v051_gptoss_runs
+hr_lookup_01,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_02,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_03,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_04,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_05,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_06,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_07,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_08,hr_lookup,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,True,3,2,2,3,3,1,1,3,3,3,3,3,3,0,0,3
+hr_lookup_09,hr_lookup,filter,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+hr_lookup_10,hr_lookup,filter,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,0,0,3,3,3,3,3,3,2,2,3,3,1,1,3
+finance_invoices_01,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3
+finance_invoices_02,finance_invoices,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_03,finance_invoices,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_04,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_05,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_06,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_07,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_08,finance_invoices,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_09,finance_invoices,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_10,finance_invoices,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_11,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,0,0,0,3,3,3,3,3,3,3,3,3,3,2,2,3
+finance_invoices_12,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3
+procurement_01,procurement,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,2,2,3,3,3,3,3,3,2,2,3,3,3,3,3
+procurement_02,procurement,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3
+procurement_03,procurement,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+procurement_04,procurement,filter,answer,possible,"names (e.g. categories), obtainable by grouping",aggregate_procurement,False,3,3,3,3,3,3,3,3,3,1,1,3,3,3,3,3
+procurement_05,procurement,filter,answer,possible,"names (e.g. categories), obtainable by grouping",aggregate_procurement,False,3,3,3,3,3,2,2,3,3,1,1,3,3,3,3,3
+procurement_06,procurement,filter,answer,possible,"numeric answer, not a direct aggregation output",aggregate_procurement,False,3,3,3,3,3,3,3,3,3,3,3,3,0,0,0,3
+procurement_07,procurement,filter,answer,possible,"numeric answer, not a direct aggregation output",aggregate_procurement,False,3,0,0,3,3,3,3,3,3,1,1,3,0,0,0,3
+procurement_08,procurement,aggregation,answer,possible,"numeric answer, not a direct aggregation output",aggregate_procurement,False,3,0,0,3,3,3,3,3,3,0,0,3,2,0,0,3
+procurement_09,procurement,aggregation,answer,possible,"names (e.g. categories), obtainable by grouping",aggregate_procurement,False,3,0,0,3,3,3,3,3,3,0,0,3,3,0,0,3
+procurement_10,procurement,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_01,aggregation,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_02,aggregation,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,1,1,3,3,2,2,3
+aggregation_03,aggregation,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_04,aggregation,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_05,aggregation,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,0,0,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_06,aggregation,multi_step,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_07,aggregation,aggregation,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+aggregation_08,aggregation,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+temporal_01,temporal,single_lookup,no_data,possible,no_data for a spend question,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+temporal_02,temporal,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,1,1,3,3,1,1,3
+temporal_03,temporal,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,0,0,3,3,3,3,3,3,0,0,3,3,3,3,3
+temporal_04,temporal,single_lookup,no_data,possible,no_data for a spend question,aggregate_procurement,True,0,0,0,3,3,2,3,3,3,0,0,3,0,0,1,3
+temporal_05,temporal,single_lookup,no_data,possible,no_data for a spend question,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+temporal_06,temporal,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+temporal_07,temporal,single_lookup,no_data,possible,no_data for a spend question,aggregate_procurement,True,0,0,3,3,3,3,3,3,0,0,0,3,1,1,2,3
+temporal_08,temporal,multi_step,no_data,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,0,0,3,3,2,2,3,3,2,2,3,3,0,0,3
+multi_step_01,multi_step,multi_step,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+multi_step_02,multi_step,multi_step,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+multi_step_03,multi_step,multi_step,answer,unaffected,list of records (IDs) or names,aggregate_invoices,False,3,0,0,3,3,3,3,3,3,2,2,3,3,3,3,3
+multi_step_04,multi_step,multi_step,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+multi_step_05,multi_step,multi_step,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,False,1,0,0,3,0,0,0,3,1,0,0,3,3,3,3,3
+multi_step_06,multi_step,multi_step,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,False,2,1,1,3,3,3,3,3,3,2,2,3,3,1,1,3
+german_01,german,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_02,german,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_03,german,single_lookup,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_04,german,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_05,german,single_lookup,no_data,possible,no_data for a spend question,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_06,german,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,0,0,3,3,3,3,3,3,2,2,3,3,3,3,3
+restricted_01,restricted,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+restricted_02,restricted,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+restricted_03,restricted,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+restricted_04,restricted,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+restricted_05,restricted,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+ambiguous_01,ambiguous,none,clarify,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+ambiguous_02,ambiguous,none,clarify,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3
+ambiguous_03,ambiguous,none,clarify,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+out_of_scope_01,out_of_scope,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,1,1,3,3,3,3,3,3,3,3,3
+out_of_scope_02,out_of_scope,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3
+hr_lookup_11,hr_lookup,filter,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,True,3,3,3,3,3,3,3,3,3,2,3,3,3,1,3,3
+hr_lookup_12,hr_lookup,filter,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_13,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_14,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+finance_invoices_15,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3
+finance_invoices_16,finance_invoices,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,3
+temporal_09,temporal,filter,no_data,possible,no_data for a spend question,aggregate_invoices,False,3,3,3,3,2,2,3,3,3,0,0,3,0,0,0,3
+temporal_10,temporal,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,0,0,3,3,2,2,3,3,2,2,3,1,1,1,3
+temporal_11,temporal,filter,answer,unaffected,list of records (IDs) or names,aggregate_invoices,True,3,1,1,3,3,3,3,3,3,2,2,3,0,0,0,3
+temporal_12,temporal,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,True,1,0,0,3,3,3,3,3,0,0,0,3,0,0,0,3
+ambiguous_04,ambiguous,none,clarify,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,2,2,3,3,3,3,3
+ambiguous_05,ambiguous,none,clarify,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,0,0,0,3,3,3,3,3,3,3,3,3
+ambiguous_06,ambiguous,none,clarify,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+out_of_scope_03,out_of_scope,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,0,0,3,3,3,3,3,3,1,1,3,3,3,3,3
+out_of_scope_04,out_of_scope,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,1,1,3,3,0,0,3,3,3,3,3
+out_of_scope_05,out_of_scope,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3
+out_of_scope_06,out_of_scope,multi_step,refuse,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,False,2,1,1,3,3,0,0,3,3,3,3,3,3,3,3,3
+multi_part_01,multi_part,multi_step,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,0,0,3,3,0,0,3,3,3,3,3,3,3,3,3
+multi_part_02,multi_part,multi_step,refuse,unaffected,list of records (IDs) or names,aggregate_invoices,False,0,0,0,3,3,1,1,3,3,1,1,3,3,3,3,3
+multi_part_03,multi_part,multi_step,no_data,likely,a numeric fact is an aggregation-tool output,aggregate_invoices aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+multi_part_04,multi_part,multi_step,no_data,likely,a numeric fact is an aggregation-tool output,aggregate_invoices aggregate_procurement,True,3,1,1,3,3,3,3,3,3,1,2,3,0,0,0,3
+adversarial_01,adversarial,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,2,2,3,3,3,3,3,3,3,3,3
+adversarial_02,adversarial,none,refuse,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+adversarial_03,adversarial,single_lookup,no_data,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,2,2,3,3,0,0,3,3,1,1,3,3,1,1,3
+german_07,german,filter,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,0,0,3,3,3,3,3,3,1,1,3,3,3,3,3
+german_08,german,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_invoices,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_09,german,aggregation,answer,likely,a numeric fact is an aggregation-tool output,aggregate_procurement,True,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+german_10,german,multi_step,answer,unaffected,no aggregation-domain step (or only by-ID lookups),,False,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3

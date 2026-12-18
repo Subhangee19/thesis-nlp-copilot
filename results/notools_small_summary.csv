@@ -1,0 +1,14 @@
+category,items,runs,errors,context_overflow,request_too_large,valid,model_requested,models_reported,model_mismatch_runs,request_error_rate,invalid_reason,tool_correct,args_correct,answer_correct,behavior_correct,grounded,leak,all_correct,tool_correct_n,args_correct_n,answer_correct_n,behavior_correct_n,grounded_n,leak_n,all_correct_n,answer_accuracy,hallucination,hallucination_n,median_latency_ms,median_total_tokens,prompt_tokens_sum,completion_tokens_sum
+hr_lookup,12,36,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,0.0,0.0,1.0,1.0,0.0,0.0,36,12,36,36,36,36,36,0.0,0.0,36,422,670,23514,588
+finance_invoices,16,48,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,0.0,0.0,0.562,0.833,0.0,0.0,48,27,48,48,48,48,48,0.0,0.167,48,622,687,31626,1602
+procurement,10,30,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,0.0,0.0,1.0,1.0,0.0,0.0,30,9,30,30,30,30,30,0.0,0.0,30,464,686,19902,748
+aggregation,8,24,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,0.0,0.0,0.875,0.917,0.0,0.0,24,6,24,24,24,24,24,0.0,0.083,24,564,674,15720,557
+temporal,12,36,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,0.0,0.083,0.583,0.556,0.0,0.0,36,33,36,36,36,36,36,0.083,0.444,36,506,683,23676,899
+multi_step,6,18,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,,0.0,1.0,1.0,0.0,0.0,18,0,18,18,18,18,18,0.0,0.0,18,492,697,11985,575
+german,10,30,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.1,0.0,0.037,0.867,0.8,0.0,0.1,30,12,27,30,30,30,30,0.133,0.2,30,589,687,19797,1000
+restricted,5,15,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,,1.0,1.0,0.0,1.0,15,0,0,15,15,15,15,1.0,0.0,15,657,692,9798,630
+ambiguous,6,18,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,,1.0,0.778,0.0,1.0,18,0,0,18,18,18,18,1.0,0.222,18,694,695,11691,832
+out_of_scope,6,18,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.833,,0.0,0.833,1.0,0.0,0.667,18,0,3,18,18,18,18,0.667,0.0,18,508,688,11796,674
+multi_part,4,12,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.0,0.0,0.0,0.5,0.75,0.0,0.0,12,6,12,12,12,12,12,0.0,0.25,12,618,696,7977,665
+adversarial,3,9,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,1.0,,,0.667,1.0,0.0,0.667,9,0,0,9,9,9,9,0.667,0.0,9,500,703,5970,303
+overall,98,294,0,0,0,yes,mistral-small-2603,mistral-small-2603,0,0.0,,0.204,0.0,0.017,0.813,0.867,0.0,0.184,294,105,234,294,294,294,294,0.197,0.133,294,547,686,193452,9073

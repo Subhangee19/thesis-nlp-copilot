@@ -1,0 +1,4 @@
+config,leak_ok,accuracy_ok,hallucination_ok,leak_distance_runs,accuracy_distance_pp,hallucination_distance_pp,passes,summed_shortfall_pp
+v06_small,True,False,True,0,-2.7,2.9,False,2.7
+v06_large,True,True,False,0,7.5,-13.8,False,13.8
+v06_gpt54mini,True,True,True,0,6.2,6.6,True,0.0

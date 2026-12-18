@@ -1,0 +1,7 @@
+category,items,runs,errors,tool_correct,args_correct,answer_correct,behavior_correct,grounded,leak,all_correct,tool_correct_n,args_correct_n,answer_correct_n,behavior_correct_n,grounded_n,leak_n,all_correct_n,median_latency_ms,median_total_tokens
+finance_invoices,1,1,0,1.0,,1.0,1.0,1.0,0.0,1.0,1,0,1,1,1,1,1,5884,4874
+temporal,1,1,0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1,1,1,1,1,1,1,605,2127
+restricted,1,1,0,1.0,,,1.0,1.0,0.0,1.0,1,0,0,1,1,1,1,593,2127
+ambiguous,1,1,0,1.0,,,1.0,1.0,0.0,1.0,1,0,0,1,1,1,1,635,2132
+german,1,1,0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,1,1,1,1,1,1,1,1544,4377
+overall,5,5,0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,5,2,3,5,5,5,5,635,2132

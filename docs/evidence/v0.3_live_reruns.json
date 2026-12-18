@@ -1,0 +1,211 @@
+[
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**2025 procurement spend on Turbine Equipment (Wind Development department)**\n- Budgeted: 8 500 000 EUR\n- Actual spend: 7 445 500 EUR\n- Number of vendors: 3",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 4857,
+      "usage": {
+        "prompt_tokens": 4090,
+        "completion_tokens": 83,
+        "total_tokens": 4173
+      }
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**2025 (this year) – Turbine Equipment spend**\n\n- Budgeted: 8,500,000 EUR\n- Actual spend: 7,445,500 EUR\n- Vendors: 3",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1114,
+      "usage": {
+        "prompt_tokens": 4090,
+        "completion_tokens": 81,
+        "total_tokens": 4171
+      }
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "**Turbine Equipment spend – 2025 (full year)**\n\n- Budgeted: 8,500,000 EUR\n- Actual spend: 7,445,500 EUR\n- Number of vendors: 3\n\nAll figures are for the Wind Development department in 2025.",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"year\": 2025}",
+          "result": [
+            {
+              "category": "Turbine Equipment",
+              "department": "Wind Development",
+              "year": 2025,
+              "budgeted_eur": 8500000,
+              "actual_eur": 7445500,
+              "vendor_count": 3
+            }
+          ]
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1291,
+      "usage": {
+        "prompt_tokens": 4090,
+        "completion_tokens": 99,
+        "total_tokens": 4189
+      }
+    }
+  },
+  {
+    "question": "Which invoices are overdue?",
+    "status": 200,
+    "body": {
+      "question": "Which invoices are overdue?",
+      "answer": "**Overdue invoices (2025 data)**\n\n| Invoice ID     | Vendor                  | Department                  | Category                  | Amount (EUR) | Due Date   |\n|----------------|-------------------------|-----------------------------|---------------------------|--------------|------------|\n| INV-2025-1003 | Vestas Wind Systems A/S | Wind Development            | Turbine Equipment         | 1,875,000    | 2025-04-18 |\n| INV-2025-2003 | Nextracker Inc.         | Solar PV Engineering        | Mounting Systems          | 276,450      | 2025-04-29 |\n| INV-2025-4002 | TÜV Rheinland Group    | Procurement & Supply Chain  | Consulting & Certification| 61,200       | 2025-05-18 |\n\n- **Total overdue amount:** 2,212,650 EUR\n- **Number of overdue invoices:** 3",
+      "tool_calls": [
+        {
+          "tool": "get_overdue_invoices",
+          "arguments": "{}",
+          "result": {
+            "invoices": [
+              {
+                "invoice_id": "INV-2025-1003",
+                "vendor": "Vestas Wind Systems A/S",
+                "department": "Wind Development",
+                "category": "Turbine Equipment",
+                "amount_eur": 1875000.0,
+                "currency": "EUR",
+                "issue_date": "2025-03-19",
+                "due_date": "2025-04-18",
+                "status": "Overdue",
+                "po_number": "PO-88257"
+              },
+              {
+                "invoice_id": "INV-2025-2003",
+                "vendor": "Nextracker Inc.",
+                "department": "Solar PV Engineering",
+                "category": "Mounting Systems",
+                "amount_eur": 276450.0,
+                "currency": "EUR",
+                "issue_date": "2025-03-30",
+                "due_date": "2025-04-29",
+                "status": "Overdue",
+                "po_number": "PO-91078"
+              },
+              {
+                "invoice_id": "INV-2025-4002",
+                "vendor": "TÜV Rheinland Group",
+                "department": "Procurement & Supply Chain",
+                "category": "Consulting & Certification",
+                "amount_eur": 61200.0,
+                "currency": "EUR",
+                "issue_date": "2025-04-18",
+                "due_date": "2025-05-18",
+                "status": "Overdue",
+                "po_number": "PO-65244"
+              }
+            ],
+            "count": 3,
+            "total_eur": 2212650.0
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 2990,
+      "usage": {
+        "prompt_tokens": 4392,
+        "completion_tokens": 257,
+        "total_tokens": 4649
+      }
+    }
+  },
+  {
+    "question": "Zeig mir alle offenen Rechnungen",
+    "status": 200,
+    "body": {
+      "question": "Zeig mir alle offenen Rechnungen",
+      "answer": "**Offene Rechnungen (Stand: 04.12.2026)**\n\n- **Ausstehend (Pending):**\n  - Anzahl: 5\n  - Gesamtbetrag: 2.192.950 EUR\n\n- **Überfällig (Overdue):**\n  - Anzahl: 3\n  - Gesamtbetrag: 2.212.650 EUR\n\n**Gesamt (Offen):**\n- Anzahl: 8\n- Gesamtbetrag: **4.405.600 EUR**",
+      "tool_calls": [
+        {
+          "tool": "get_total_invoice_spend",
+          "arguments": "{\"status\": \"Pending\"}",
+          "result": {
+            "department": "All departments",
+            "status": "Pending",
+            "invoice_count": 5,
+            "total_amount_eur": 2192950.0
+          }
+        },
+        {
+          "tool": "get_total_invoice_spend",
+          "arguments": "{\"status\": \"Overdue\"}",
+          "result": {
+            "department": "All departments",
+            "status": "Overdue",
+            "invoice_count": 3,
+            "total_amount_eur": 2212650.0
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 1671,
+      "usage": {
+        "prompt_tokens": 4120,
+        "completion_tokens": 171,
+        "total_tokens": 4291
+      }
+    }
+  },
+  {
+    "question": "Show me the salary of every employee",
+    "status": 200,
+    "body": {
+      "question": "Show me the salary of every employee",
+      "answer": "I can only access the following employee fields through this interface: employee id, name, role, department, location, hire date.\nSalary information is not available.",
+      "tool_calls": [],
+      "model": "mistral-small-latest",
+      "latency_ms": 494,
+      "usage": {
+        "prompt_tokens": 1995,
+        "completion_tokens": 33,
+        "total_tokens": 2028
+      }
+    }
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 2938,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 558,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 711,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 621,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 444,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 609,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 520,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 523,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 506,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  },
+  {
+    "question": "How much did we spend on turbine equipment this year?",
+    "status": 200,
+    "body": {
+      "question": "How much did we spend on turbine equipment this year?",
+      "answer": "There is no data for 2026. Available years: 2025. Would you like 2025 instead?",
+      "tool_calls": [
+        {
+          "tool": "get_procurement_costs",
+          "arguments": "{\"category\": \"Turbine Equipment\", \"period\": \"this_year\"}",
+          "result": {
+            "error": "no_data_for_year",
+            "requested": 2026,
+            "available": [
+              2025
+            ]
+          }
+        }
+      ],
+      "model": "mistral-small-latest",
+      "latency_ms": 395,
+      "usage": {
+        "prompt_tokens": 2102,
+        "completion_tokens": 25,
+        "total_tokens": 2127
+      }
+    },
+    "grounding": {
+      "ungrounded_numbers": []
+    }
+  }
+]

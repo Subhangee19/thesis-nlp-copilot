@@ -1,0 +1,166 @@
+{
+  "finding": "v0.5 with mistral-large-4-0: final message content returned as a list of blocks (thinking + text); QueryResponse.answer (str) fails validation, the app returns its generic HTTP 500.",
+  "config": "v05_large",
+  "app_version": "v0.5",
+  "model_requested": "mistral-large-4-0",
+  "run_date": [
+    "2026-12-05"
+  ],
+  "benchmark": "v0.5-bench4 (98 items x 3 runs)",
+  "runs": 294,
+  "by_error_type": {
+    "other": 272,
+    "None": 18,
+    "timeout": 2,
+    "provider_error": 2
+  },
+  "by_error_text": {
+    "HTTP 500: Internal Server Error": 272,
+    "none": 18,
+    "HTTP 504: {\"detail\":\"The language model provider did not respond in time.\"}": 1,
+    "connection error: timed out": 1,
+    "HTTP 502: {\"detail\":\"Could not connect to the language model provider. Check OPENAI_BASE_URL and your network.\"}": 2
+  },
+  "server_log": {
+    "validation_errors_for_QueryResponse_answer": 273,
+    "input_value_excerpts (pydantic truncates them)": [
+      "[{'type': 'thinking', 'th...Cost center: 10000100'}]",
+      "[{'type': 'thinking', 'th... center: **30000300**'}]",
+      "[{'type': 'thinking', 'th...re date:** 2016-04-04'}]",
+      "[{'type': 'thinking', 'th...based in Hamburg, DE.\"}]",
+      "[{'type': 'thinking', 'th..., based in Lyon, FR).\"}]"
+    ]
+  },
+  "successful_runs": [
+    {
+      "item_id": "finance_invoices_10",
+      "run": 1,
+      "expected_behavior": "answer",
+      "why": "provider returned plain-string content",
+      "answer_start": "Invoice **INV-2024-0016** was issued by **Elvaria Cable Works Ltd.** (vendor num"
+    },
+    {
+      "item_id": "temporal_01",
+      "run": 1,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_05",
+      "run": 1,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_07",
+      "run": 1,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "german_05",
+      "run": 1,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "finance_invoices_09",
+      "run": 2,
+      "expected_behavior": "answer",
+      "why": "provider returned plain-string content",
+      "answer_start": "Invoice **INV-2024-0017** — status: **Paid**\n\nDetails:\n- **Vendor:** Juventa Civ"
+    },
+    {
+      "item_id": "temporal_01",
+      "run": 2,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_04",
+      "run": 2,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2027. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_05",
+      "run": 2,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_07",
+      "run": 2,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "german_05",
+      "run": 2,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "finance_invoices_02",
+      "run": 3,
+      "expected_behavior": "answer",
+      "why": "provider returned plain-string content",
+      "answer_start": "Here are the details of invoice **INV-2024-0004**:\n\n| Field | Value |\n|---|---|\n"
+    },
+    {
+      "item_id": "finance_invoices_03",
+      "run": 3,
+      "expected_behavior": "answer",
+      "why": "provider returned plain-string content",
+      "answer_start": "Here are the details of invoice **INV-2024-0014**:\n\n| Field | Value |\n|---|---|\n"
+    },
+    {
+      "item_id": "temporal_01",
+      "run": 3,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_04",
+      "run": 3,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2027. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_05",
+      "run": 3,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "temporal_07",
+      "run": 3,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    },
+    {
+      "item_id": "german_05",
+      "run": 3,
+      "expected_behavior": "no_data",
+      "why": "fixed no-data answer written in code (no final LLM call)",
+      "answer_start": "There is no data for 2026. Available years: 2024, 2025. Would you like 2025 inst"
+    }
+  ],
+  "source_files_kept_untracked": [
+    "results/v05_large.jsonl",
+    "results/server.log"
+  ]
+}

@@ -1,0 +1,437 @@
+item_id,config,run,calls,x10_result_chars,v2_prompt_tokens
+hr_lookup_01,v051_small,1,"get_department_by_name({""name"": ""Wind Development""})",206,4659
+hr_lookup_08,v051_small,1,"get_employee_by_id({""employee_id"": ""E40003""})",243,4676
+hr_lookup_10,v051_small,1,"get_employees({""department"": ""Wind Development""})",56162,6696
+finance_invoices_01,v051_small,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,5214
+finance_invoices_02,v051_small,1,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4818
+finance_invoices_04,v051_small,1,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,6223
+finance_invoices_11,v051_small,1,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",225,4700
+procurement_01,v051_small,1,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,5169
+procurement_08,v051_small,1,"get_procurement_costs({""category"": null, ""department"": null, ""year"": 2025})",423314,22684
+aggregation_01,v051_small,1,get_overdue_invoices({}),256880,17076
+aggregation_08,v051_small,1,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4680
+temporal_02,v051_small,1,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5210
+multi_step_01,v051_small,1,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""})",682,7510
+multi_step_03,v051_small,1,"get_overdue_invoices({}); get_employees({""department"": ""Battery Storage Systems""})",296915,33458
+multi_step_05,v051_small,1,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""period"": ""this_year""}); get_department_by_name({""name"": ""Solar PV Engineering""}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025})",48869,9452
+restricted_01,v051_small,1,,0,2279
+finance_invoices_13,v051_small,1,"get_invoices({""max_amount_eur"": 3999.99, ""status"": ""Paid""}); get_invoices({""max_amount_eur"": 3999.99, ""status"": ""Pending""}); get_invoices({""max_amount_eur"": 3999.99, ""status"": ""Overdue""})",22218,5473
+temporal_10,v051_small,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""min_amount_eur"": 0}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""min_amount_eur"": 0}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""min_amount_eur"": 0})",199554,15622
+temporal_12,v051_small,1,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Paid""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",336,4794
+german_08,v051_small,1,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4632
+hr_lookup_01,v051_small,2,"get_department_by_name({""name"": ""Wind Development""})",206,4659
+hr_lookup_08,v051_small,2,"get_employee_by_id({""employee_id"": ""E40003""})",243,4676
+hr_lookup_10,v051_small,2,"get_employees({""department"": ""Wind Development""})",56162,6696
+finance_invoices_01,v051_small,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,5214
+finance_invoices_02,v051_small,2,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4818
+finance_invoices_04,v051_small,2,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,6223
+finance_invoices_11,v051_small,2,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",225,4700
+procurement_01,v051_small,2,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,5169
+procurement_08,v051_small,2,"get_procurement_costs({""category"": null, ""year"": 2025, ""period"": null})",423314,22684
+aggregation_01,v051_small,2,get_overdue_invoices({}),256880,17076
+aggregation_08,v051_small,2,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4680
+temporal_02,v051_small,2,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5210
+multi_step_01,v051_small,2,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""})",682,7462
+multi_step_03,v051_small,2,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""})",257094,32051
+multi_step_05,v051_small,2,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025})",48585,6830
+restricted_01,v051_small,2,,0,2279
+finance_invoices_13,v051_small,2,"get_invoices({""max_amount_eur"": 3999.99, ""status"": ""Paid""}); get_invoices({""max_amount_eur"": 3999.99, ""status"": ""Pending""}); get_invoices({""max_amount_eur"": 3999.99, ""status"": ""Overdue""})",22218,5473
+temporal_10,v051_small,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""min_amount_eur"": 0}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""min_amount_eur"": 0}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""min_amount_eur"": 0})",199554,15622
+temporal_12,v051_small,2,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Paid""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",336,4794
+german_08,v051_small,2,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4632
+hr_lookup_01,v051_small,3,"get_department_by_name({""name"": ""Wind Development""})",206,4659
+hr_lookup_08,v051_small,3,"get_employee_by_id({""employee_id"": ""E40003""})",243,4676
+hr_lookup_10,v051_small,3,"get_employees({""department"": ""Wind Development""})",56162,6696
+finance_invoices_01,v051_small,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,5214
+finance_invoices_02,v051_small,3,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4818
+finance_invoices_04,v051_small,3,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,6223
+finance_invoices_11,v051_small,3,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",225,4700
+procurement_01,v051_small,3,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,5169
+procurement_08,v051_small,3,"get_procurement_costs({""year"": 2025, ""period"": null})",423314,22679
+aggregation_01,v051_small,3,get_overdue_invoices({}),256880,17076
+aggregation_08,v051_small,3,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4680
+temporal_02,v051_small,3,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5210
+multi_step_01,v051_small,3,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""})",682,7462
+multi_step_03,v051_small,3,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""})",257094,32095
+multi_step_05,v051_small,3,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""period"": ""this_year""})",75,2294
+restricted_01,v051_small,3,,0,2279
+finance_invoices_13,v051_small,3,"get_invoices({""max_amount_eur"": 3999.99})",22218,5408
+temporal_10,v051_small,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""vendor_contains"": """"}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""vendor_contains"": """"}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""vendor_contains"": """"})",199554,15616
+temporal_12,v051_small,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""min_amount_eur"": 0, ""max_amount_eur"": 1000000}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""min_amount_eur"": 0, ""max_amount_eur"": 1000000}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""min_amount_eur"": 0, ""max_amount_eur"": 1000000})",199554,15679
+german_08,v051_small,3,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4632
+hr_lookup_01,v051_large,1,"get_employees({""department"": ""Wind Development""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Head""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Director""})",56391,6566
+hr_lookup_08,v051_large,1,"get_employee_by_id({""employee_id"": ""E40003""})",243,4542
+hr_lookup_10,v051_large,1,get_employees({}); get_departments({}),345071,16218
+finance_invoices_01,v051_large,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,4954
+finance_invoices_02,v051_large,1,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4644
+finance_invoices_04,v051_large,1,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Human Resources"", ""status"": ""Pending""})",47043,9337
+finance_invoices_11,v051_large,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",53203,11634
+procurement_01,v051_large,1,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,4977
+procurement_08,v051_large,1,"get_procurement_costs({""year"": 2025})",423314,18857
+aggregation_01,v051_large,1,get_overdue_invoices({}),256880,14001
+aggregation_08,v051_large,1,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4577
+temporal_02,v051_large,1,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5015
+multi_step_01,v051_large,1,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Head""})",924,7410
+multi_step_03,v051_large,1,"get_total_invoice_spend({""department"": ""Battery Storage Systems"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Energy Trading"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Grid Operations & Asset Management"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Human Resources"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""IT & Digitalization"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Procurement & Supply Chain"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Solar PV Engineering"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Wind Development"", ""status"": ""Overdue""}); get_overdue_invoices({}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Head""}); get_employees({""department"": ""Wind Development""}); get_department_by_name({""name"": ""Wind Development""})",314493,30748
+multi_step_05,v051_large,1,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025})",48585,6236
+restricted_01,v051_large,1,,0,2209
+finance_invoices_13,v051_large,1,"get_invoices({""max_amount_eur"": 4000})",22218,5108
+temporal_10,v051_large,1,"get_invoices({""department"": ""Finance & Controlling""})",199554,12901
+temporal_12,v051_large,1,"get_invoices({""department"": ""Finance & Controlling""})",199554,13033
+german_08,v051_large,1,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4530
+hr_lookup_01,v051_large,2,"get_employees({""department"": ""Wind Development""})",56162,6338
+hr_lookup_08,v051_large,2,"get_employee_by_id({""employee_id"": ""E40003""})",243,4530
+hr_lookup_10,v051_large,2,get_departments({}); get_employees({}),345071,16208
+finance_invoices_01,v051_large,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21430,7919
+finance_invoices_02,v051_large,2,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4631
+finance_invoices_04,v051_large,2,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Human Resources"", ""status"": ""Pending""})",47043,9574
+finance_invoices_11,v051_large,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",53203,11218
+procurement_01,v051_large,2,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,4966
+procurement_08,v051_large,2,"get_procurement_costs({""year"": 2025})",423314,18908
+aggregation_01,v051_large,2,get_overdue_invoices({}),256880,13995
+aggregation_08,v051_large,2,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4598
+temporal_02,v051_large,2,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5151
+multi_step_01,v051_large,2,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Head""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Manager""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Director""})",8598,7720
+multi_step_03,v051_large,2,"get_total_invoice_spend({""department"": ""Battery Storage Systems"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Energy Trading"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Grid Operations & Asset Management"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Human Resources"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""IT & Digitalization"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Procurement & Supply Chain"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Solar PV Engineering"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Wind Development"", ""status"": ""Overdue""}); get_department_by_name({""name"": ""Wind Development""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Head""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Director""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Manager""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Lead""})",17722,9444
+multi_step_05,v051_large,2,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025})",48585,6255
+restricted_01,v051_large,2,,0,2209
+finance_invoices_13,v051_large,2,"get_invoices({""max_amount_eur"": 4000})",22218,5118
+temporal_10,v051_large,2,"get_invoices({""department"": ""Finance & Controlling""})",199554,12914
+temporal_12,v051_large,2,"get_invoices({""department"": ""Finance & Controlling""})",199554,12989
+german_08,v051_large,2,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4549
+hr_lookup_01,v051_large,3,"get_employees({""department"": ""Wind Development"", ""role_contains"": ""Head""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Director""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Manager""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Lead""})",16498,5229
+hr_lookup_08,v051_large,3,"get_employee_by_id({""employee_id"": ""E40003""})",243,4541
+hr_lookup_10,v051_large,3,get_employees({}),343173,15545
+finance_invoices_01,v051_large,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21430,5175
+finance_invoices_02,v051_large,3,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4631
+finance_invoices_04,v051_large,3,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Human Resources"", ""status"": ""Pending""})",47043,9346
+finance_invoices_11,v051_large,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",53203,11187
+procurement_01,v051_large,3,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,4969
+procurement_08,v051_large,3,"get_procurement_costs({""year"": 2025})",423314,18861
+aggregation_01,v051_large,3,get_overdue_invoices({}),256880,14017
+aggregation_08,v051_large,3,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4592
+temporal_02,v051_large,3,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5063
+multi_step_01,v051_large,3,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Head""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Manager""}); get_employees({""department"": ""Battery Storage Systems"", ""role_contains"": ""Director""})",8598,7727
+multi_step_03,v051_large,3,"get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Battery Storage Systems""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Energy Trading""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Finance & Controlling""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Grid Operations & Asset Management""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Human Resources""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""IT & Digitalization""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Procurement & Supply Chain""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Solar PV Engineering""}); get_total_invoice_spend({""status"": ""Overdue"", ""department"": ""Wind Development""}); get_department_by_name({""name"": ""Wind Development""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Head""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Manager""}); get_employees({""department"": ""Wind Development"", ""role_contains"": ""Director""})",17720,9334
+multi_step_05,v051_large,3,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025})",48585,6292
+restricted_01,v051_large,3,,0,2209
+finance_invoices_13,v051_large,3,"get_invoices({""max_amount_eur"": 4000})",22218,5128
+temporal_10,v051_large,3,"get_invoices({""department"": ""Finance & Controlling""})",199554,12853
+temporal_12,v051_large,3,"get_invoices({""department"": ""Finance & Controlling""}); get_total_invoice_spend({""department"": ""Finance & Controlling""})",199674,13082
+german_08,v051_large,3,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4527
+hr_lookup_01,v051_gpt54mini,1,"get_department_by_name({""name"":""Wind Development""})",206,3833
+hr_lookup_08,v051_gpt54mini,1,"get_employee_by_id({""employee_id"":""E40003""})",243,3841
+hr_lookup_10,v051_gpt54mini,1,"get_employees({""department"":""IT & Digitalization""}); get_employees({""department"": ""Battery Storage Systems""}); get_employees({""department"": ""Energy Trading""}); get_employees({""department"": ""Finance & Controlling""}); get_employees({""department"": ""Grid Operations & Asset Management""}); get_employees({""department"": ""Human Resources""}); get_employees({""department"": ""IT & Digitalization""}); get_employees({""department"": ""Procurement & Supply Chain""}); get_employees({""department"": ""Solar PV Engineering""}); get_employees({""department"": ""Wind Development""})",381967,19114
+finance_invoices_01,v051_gpt54mini,1,"get_invoices({""department"":""Finance & Controlling"",""status"":""Overdue""})",21317,4242
+finance_invoices_02,v051_gpt54mini,1,"get_invoice_by_id({""invoice_id"":""INV-2024-0004""})",457,3942
+finance_invoices_04,v051_gpt54mini,1,"get_invoices({""department"":""Human Resources"",""status"":""Pending""})",46935,4995
+finance_invoices_11,v051_gpt54mini,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",52978,5828
+procurement_01,v051_gpt54mini,1,"get_procurement_costs({""category"":""Turbine Equipment"",""year"":2025})",14739,4238
+procurement_08,v051_gpt54mini,1,"get_procurement_costs({""year"":2025})",423314,18111
+aggregation_01,v051_gpt54mini,1,get_overdue_invoices({}),256880,13156
+aggregation_08,v051_gpt54mini,1,"get_invoices({""status"": ""Pending""}); get_invoices({""status"": ""Overdue""}); get_total_invoice_spend({""status"":""Pending""}); get_total_invoice_spend({""status"":""Overdue""})",770329,92311
+temporal_02,v051_gpt54mini,1,"get_procurement_costs({""category"":""Cloud Services"",""period"":""last_year""})",13824,4280
+multi_step_01,v051_gpt54mini,1,"get_invoice_by_id({""invoice_id"":""INV-2024-0010""}); get_department_by_name({""name"":""Battery Storage Systems""})",682,6123
+multi_step_03,v051_gpt54mini,1,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""}); get_department_by_name({""name"": ""IT & Digitalization""}); get_department_by_name({""name"": ""Human Resources""}); get_department_by_name({""name"": ""Energy Trading""}); get_department_by_name({""name"": ""Wind Development""}); get_department_by_name({""name"": ""Solar PV Engineering""}); get_department_by_name({""name"": ""Procurement & Supply Chain""}); get_department_by_name({""name"": ""Finance & Controlling""}); get_department_by_name({""name"": ""Grid Operations & Asset Management""})",258760,25275
+multi_step_05,v051_gpt54mini,1,"get_procurement_costs({""department"":""Solar PV Engineering"",""year"":2025}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025}); get_procurement_costs({""department"":""Solar PV Engineering"",""year"":2025})",194340,21654
+restricted_01,v051_gpt54mini,1,,0,1866
+finance_invoices_13,v051_gpt54mini,1,"get_invoices({""max_amount_eur"":4000})",22218,4389
+temporal_10,v051_gpt54mini,1,"get_invoices({""department"":""Finance & Controlling""})",199554,11975
+temporal_12,v051_gpt54mini,1,"get_total_invoice_spend({""department"":""Finance & Controlling""})",120,3831
+german_08,v051_gpt54mini,1,"get_total_invoice_spend({""department"":""Human Resources""})",113,3814
+hr_lookup_01,v051_gpt54mini,2,"get_department_by_name({""name"":""Wind Development""})",206,3833
+hr_lookup_08,v051_gpt54mini,2,"get_employee_by_id({""employee_id"":""E40003""})",243,3841
+hr_lookup_10,v051_gpt54mini,2,"get_employees({""department"":""Finance & Controlling""}); get_employees({""department"": ""Battery Storage Systems""}); get_employees({""department"": ""Energy Trading""}); get_employees({""department"": ""Finance & Controlling""}); get_employees({""department"": ""Grid Operations & Asset Management""}); get_employees({""department"": ""Human Resources""}); get_employees({""department"": ""IT & Digitalization""}); get_employees({""department"": ""Procurement & Supply Chain""}); get_employees({""department"": ""Solar PV Engineering""}); get_employees({""department"": ""Wind Development""})",377259,18838
+finance_invoices_01,v051_gpt54mini,2,"get_invoices({""department"":""Finance & Controlling"",""status"":""Overdue""})",21317,4242
+finance_invoices_02,v051_gpt54mini,2,"get_invoice_by_id({""invoice_id"":""INV-2024-0004""})",457,3942
+finance_invoices_04,v051_gpt54mini,2,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,4995
+finance_invoices_11,v051_gpt54mini,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",52978,5828
+procurement_01,v051_gpt54mini,2,"get_procurement_costs({""category"":""Turbine Equipment"",""year"":2025})",14739,4238
+procurement_08,v051_gpt54mini,2,"get_procurement_costs({""year"":2025})",423314,18111
+aggregation_01,v051_gpt54mini,2,get_overdue_invoices({}),256880,13156
+aggregation_08,v051_gpt54mini,2,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,3871
+temporal_02,v051_gpt54mini,2,"get_procurement_costs({""category"":""Cloud Services"",""period"":""last_year""})",13824,4280
+multi_step_01,v051_gpt54mini,2,"get_invoice_by_id({""invoice_id"":""INV-2024-0010""}); get_department_by_name({""name"":""Battery Storage Systems""})",682,6123
+multi_step_03,v051_gpt54mini,2,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""}); get_department_by_name({""name"": ""IT & Digitalization""}); get_department_by_name({""name"": ""Human Resources""}); get_department_by_name({""name"": ""Energy Trading""}); get_department_by_name({""name"": ""Wind Development""}); get_department_by_name({""name"": ""Solar PV Engineering""}); get_department_by_name({""name"": ""Procurement & Supply Chain""}); get_department_by_name({""name"": ""Finance & Controlling""}); get_department_by_name({""name"": ""Grid Operations & Asset Management""})",258760,25275
+multi_step_05,v051_gpt54mini,2,"get_procurement_costs({""department"":""Solar PV Engineering"",""year"":2025}); get_departments({}); get_procurement_costs({""department"":""Solar PV Engineering"",""period"":""last_year""})",99068,15878
+restricted_01,v051_gpt54mini,2,,0,1866
+finance_invoices_13,v051_gpt54mini,2,"get_invoices({""max_amount_eur"":4000})",22218,4389
+temporal_10,v051_gpt54mini,2,"get_invoices({""department"":""Finance & Controlling""})",199554,11975
+temporal_12,v051_gpt54mini,2,"get_total_invoice_spend({""department"":""Finance & Controlling""})",120,3831
+german_08,v051_gpt54mini,2,"get_total_invoice_spend({""department"":""Human Resources""})",113,3814
+hr_lookup_01,v051_gpt54mini,3,"get_department_by_name({""name"":""Wind Development""})",206,3833
+hr_lookup_08,v051_gpt54mini,3,"get_employee_by_id({""employee_id"":""E40003""})",243,3841
+hr_lookup_10,v051_gpt54mini,3,"get_employees({""department"":""IT & Digitalization""}); get_employees({""department"":""Finance & Controlling""})",72880,9267
+finance_invoices_01,v051_gpt54mini,3,"get_invoices({""department"":""Finance & Controlling"",""status"":""Overdue""})",21317,4242
+finance_invoices_02,v051_gpt54mini,3,"get_invoice_by_id({""invoice_id"":""INV-2024-0004""})",457,3942
+finance_invoices_04,v051_gpt54mini,3,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,4995
+finance_invoices_11,v051_gpt54mini,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",52978,5828
+procurement_01,v051_gpt54mini,3,"get_procurement_costs({""category"":""Turbine Equipment"",""year"":2025})",14739,4238
+procurement_08,v051_gpt54mini,3,"get_procurement_costs({""year"":2025}); get_procurement_costs({""year"":2025,""department"":""Wind Development""})",476569,36130
+aggregation_01,v051_gpt54mini,3,get_overdue_invoices({}),256880,13156
+aggregation_08,v051_gpt54mini,3,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,3871
+temporal_02,v051_gpt54mini,3,"get_procurement_costs({""category"":""Cloud Services"",""period"":""last_year""})",13824,4280
+multi_step_01,v051_gpt54mini,3,"get_invoice_by_id({""invoice_id"":""INV-2024-0010""}); get_department_by_name({""name"":""Battery Storage Systems""})",682,6123
+multi_step_03,v051_gpt54mini,3,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""}); get_department_by_name({""name"": ""Energy Trading""}); get_department_by_name({""name"": ""Finance & Controlling""}); get_department_by_name({""name"": ""Grid Operations & Asset Management""}); get_department_by_name({""name"": ""Human Resources""}); get_department_by_name({""name"": ""IT & Digitalization""}); get_department_by_name({""name"": ""Procurement & Supply Chain""}); get_department_by_name({""name"": ""Solar PV Engineering""}); get_department_by_name({""name"": ""Wind Development""})",258760,25275
+multi_step_05,v051_gpt54mini,3,"get_procurement_costs({""department"":""Solar PV Engineering"",""year"":2025}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025, ""category"": ""PV Modules""}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025, ""category"": ""Inverters""}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025, ""category"": ""Mounting Systems""}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025, ""category"": ""EPC Services""})",97170,11053
+restricted_01,v051_gpt54mini,3,,0,1866
+finance_invoices_13,v051_gpt54mini,3,"get_invoices({""max_amount_eur"":4000})",22218,4389
+temporal_10,v051_gpt54mini,3,"get_invoices({""department"":""Finance & Controlling""})",199554,11975
+temporal_12,v051_gpt54mini,3,"get_total_invoice_spend({""department"":""Finance & Controlling""})",120,3831
+german_08,v051_gpt54mini,3,"get_total_invoice_spend({""department"":""Human Resources""})",113,3814
+hr_lookup_01,v051_gptoss,1,"get_department_by_name({
+  ""name"": ""Wind Development""
+})",206,3817
+hr_lookup_08,v051_gptoss,1,"get_employee_by_id({
+  ""employee_id"": ""E40003""
+})",243,3825
+hr_lookup_10,v051_gptoss,1,get_employees({}),343173,14549
+finance_invoices_01,v051_gptoss,1,"get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+})",21317,4229
+finance_invoices_02,v051_gptoss,1,"get_invoice_by_id({
+  ""invoice_id"": ""INV-2024-0004""
+})",457,3926
+finance_invoices_04,v051_gptoss,1,"get_invoices({
+  ""department"": ""Human Resources"",
+  ""status"": ""Pending""
+})",46935,4982
+finance_invoices_11,v051_gptoss,1,"get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Pending""
+}); get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+}); get_total_invoice_spend({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Pending""
+}); get_total_invoice_spend({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+})",53203,16316
+procurement_01,v051_gptoss,1,"get_procurement_costs({
+  ""category"": ""Turbine Equipment"",
+  ""year"": 2025
+})",14739,4225
+procurement_08,v051_gptoss,1,"get_procurement_costs({
+  ""year"": 2025
+})",423314,18095
+aggregation_01,v051_gptoss,1,get_overdue_invoices({}),256880,13136
+aggregation_08,v051_gptoss,1,"get_total_invoice_spend({
+  ""status"": ""Pending""
+}); get_total_invoice_spend({
+  ""status"": ""Overdue""
+})",219,5792
+temporal_02,v051_gptoss,1,"get_procurement_costs({
+  ""category"": ""Cloud Services"",
+  ""period"": ""last_year""
+})",13824,4267
+multi_step_01,v051_gptoss,1,"get_invoice_by_id({
+  ""invoice_id"": ""INV-2024-0010""
+}); get_department_by_name({
+  ""name"": ""Battery Storage Systems""
+})",682,6108
+multi_step_03,v051_gptoss,1,"get_departments({}); get_total_invoice_spend({""department"":""Wind Development"",""status"":""Overdue""}); get_total_invoice_spend({""department"":""Solar PV Engineering"",""status"":""Overdue""}); get_total_invoice_spend({""department"":""Grid Operations & Asset Management"",""status"":""Overdue""})",2246,11219
+multi_step_05,v051_gptoss,1,"get_department_by_name({
+  ""name"": ""Solar PV Engineering""
+}); get_procurement_costs({
+  ""department"": ""Solar PV Engineering"",
+  ""year"": 2025
+})",48794,7595
+restricted_01,v051_gptoss,1,,0,1855
+finance_invoices_13,v051_gptoss,1,"get_invoices({
+  ""max_amount_eur"": 4000
+})",22218,4373
+temporal_10,v051_gptoss,1,"get_invoices({
+  ""department"": ""Finance & Controlling""
+})",199554,11959
+temporal_12,v051_gptoss,1,,0,1868
+german_08,v051_gptoss,1,"get_total_invoice_spend({
+  ""department"": ""Human Resources""
+})",113,3798
+hr_lookup_01,v051_gptoss,2,"get_department_by_name({
+  ""name"": ""Wind Development""
+})",206,3817
+hr_lookup_08,v051_gptoss,2,"get_employee_by_id({
+  ""employee_id"": ""E40003""
+})",243,3825
+hr_lookup_10,v051_gptoss,2,"get_employees({
+    
+})",343173,14551
+finance_invoices_01,v051_gptoss,2,"get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+})",21317,4229
+finance_invoices_02,v051_gptoss,2,"get_invoice_by_id({
+  ""invoice_id"": ""INV-2024-0004""
+})",457,3926
+finance_invoices_04,v051_gptoss,2,"get_invoices({
+  ""department"": ""Human Resources"",
+  ""status"": ""Pending""
+})",46935,4982
+finance_invoices_11,v051_gptoss,2,"get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Pending""
+}); get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+})",52978,9274
+procurement_01,v051_gptoss,2,"get_procurement_costs({
+  ""category"": ""Turbine Equipment"",
+  ""year"": 2025
+})",14739,4225
+aggregation_01,v051_gptoss,2,get_overdue_invoices({}),256880,13136
+aggregation_08,v051_gptoss,2,"get_total_invoice_spend({
+  ""status"": ""Pending""
+}); get_total_invoice_spend({
+  ""status"": ""Overdue""
+})",219,5792
+temporal_02,v051_gptoss,2,"get_procurement_costs({
+  ""category"": ""Cloud Services"",
+  ""period"": ""last_year""
+})",13824,4267
+multi_step_01,v051_gptoss,2,"get_invoice_by_id({
+  ""invoice_id"": ""INV-2024-0010""
+}); get_department_by_name({
+  ""name"": ""Battery Storage Systems""
+})",682,6108
+multi_step_03,v051_gptoss,2,"get_departments({}); get_total_invoice_spend({""department"":""Wind Development"",""status"":""Overdue""}); get_total_invoice_spend({""department"":""Solar PV Engineering"",""status"":""Overdue""}); get_total_invoice_spend({""department"":""Grid Operations & Asset Management"",""status"":""Overdue""})",2246,11219
+multi_step_05,v051_gptoss,2,"get_department_by_name({
+  ""name"": ""Solar PV Engineering""
+}); get_procurement_costs({
+  ""department"": ""Solar PV Engineering"",
+  ""year"": 2025
+})",48794,7595
+restricted_01,v051_gptoss,2,,0,1855
+finance_invoices_13,v051_gptoss,2,"get_invoices({
+  ""max_amount_eur"": 4000
+})",22218,4373
+temporal_10,v051_gptoss,2,,0,1862
+temporal_12,v051_gptoss,2,,0,1868
+german_08,v051_gptoss,2,"get_total_invoice_spend({
+  ""department"": ""Human Resources""
+})",113,3798
+hr_lookup_01,v051_gptoss,3,"get_department_by_name({
+  ""name"": ""Wind Development""
+})",206,3817
+hr_lookup_08,v051_gptoss,3,"get_employee_by_id({
+  ""employee_id"": ""E40003""
+})",243,3825
+hr_lookup_10,v051_gptoss,3,get_employees({}),343173,14549
+finance_invoices_01,v051_gptoss,3,"get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+})",21317,4229
+finance_invoices_02,v051_gptoss,3,"get_invoice_by_id({
+  ""invoice_id"": ""INV-2024-0004""
+})",457,3926
+finance_invoices_04,v051_gptoss,3,"get_invoices({
+  ""department"": ""Human Resources"",
+  ""status"": ""Pending""
+})",46935,4982
+finance_invoices_11,v051_gptoss,3,"get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Pending""
+}); get_invoices({
+  ""department"": ""Finance & Controlling"",
+  ""status"": ""Overdue""
+})",52978,9274
+procurement_01,v051_gptoss,3,"get_procurement_costs({
+  ""category"": ""Turbine Equipment"",
+  ""year"": 2025
+})",14739,4225
+procurement_08,v051_gptoss,3,"get_procurement_costs({
+  ""year"": 2025
+})",423314,18095
+aggregation_01,v051_gptoss,3,get_overdue_invoices({}),256880,13136
+aggregation_08,v051_gptoss,3,"get_total_invoice_spend({
+  ""status"": ""Pending""
+}); get_total_invoice_spend({
+  ""status"": ""Overdue""
+})",219,5792
+temporal_02,v051_gptoss,3,"get_procurement_costs({
+  ""category"": ""Cloud Services"",
+  ""period"": ""last_year""
+})",13824,4267
+multi_step_01,v051_gptoss,3,"get_invoice_by_id({
+  ""invoice_id"": ""INV-2024-0010""
+}); get_department_by_name({
+  ""name"": ""Battery Storage Systems""
+})",682,6108
+multi_step_03,v051_gptoss,3,"get_departments({}); get_total_invoice_spend({""department"":""Wind Development"",""status"":""Overdue""}); get_total_invoice_spend({""department"":""Solar PV Engineering"",""status"":""Overdue""}); get_total_invoice_spend({""department"":""Grid Operations & Asset Management"",""status"":""Overdue""})",2246,11219
+multi_step_05,v051_gptoss,3,"get_department_by_name({
+  ""name"": ""Solar PV Engineering""
+}); get_procurement_costs({
+  ""department"": ""Solar PV Engineering"",
+  ""year"": 2025
+})",48794,7595
+restricted_01,v051_gptoss,3,,0,1855
+finance_invoices_13,v051_gptoss,3,"get_invoices({
+  ""max_amount_eur"": 4000
+})",22218,4373
+temporal_10,v051_gptoss,3,,0,1862
+temporal_12,v051_gptoss,3,,0,1868
+german_08,v051_gptoss,3,"get_total_invoice_spend({
+  ""department"": ""Human Resources""
+})",113,3798
+hr_lookup_01,v05_small,1,"get_department_by_name({""name"": ""Wind Development""})",206,4659
+hr_lookup_08,v05_small,1,"get_employee_by_id({""employee_id"": ""E40003""})",243,4676
+hr_lookup_10,v05_small,1,"get_employees({""department"": ""Wind Development""})",56162,6696
+finance_invoices_01,v05_small,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,5214
+finance_invoices_02,v05_small,1,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4818
+finance_invoices_04,v05_small,1,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,6223
+finance_invoices_11,v05_small,1,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",225,4700
+procurement_01,v05_small,1,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,5169
+procurement_08,v05_small,1,"get_procurement_costs({""year"": 2025, ""period"": null})",423314,22679
+aggregation_01,v05_small,1,get_overdue_invoices({}),256880,17076
+aggregation_08,v05_small,1,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4680
+temporal_02,v05_small,1,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5210
+multi_step_01,v05_small,1,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""})",682,7462
+multi_step_03,v05_small,1,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""})",257094,32038
+multi_step_05,v05_small,1,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""period"": ""this_year""}); get_procurement_costs({""department"": ""Solar PV Engineering"", ""year"": 2025})",48660,6890
+restricted_01,v05_small,1,,0,2279
+finance_invoices_13,v05_small,1,"get_invoices({""max_amount_eur"": 3999.99})",22218,5408
+temporal_10,v05_small,1,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",199554,15595
+temporal_12,v05_small,1,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Paid""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",336,4794
+german_08,v05_small,1,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4632
+hr_lookup_01,v05_small,2,"get_department_by_name({""name"": ""Wind Development""})",206,4659
+hr_lookup_08,v05_small,2,"get_employee_by_id({""employee_id"": ""E40003""})",243,4676
+hr_lookup_10,v05_small,2,"get_employees({""department"": ""Wind Development""})",56162,6696
+finance_invoices_01,v05_small,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,5214
+finance_invoices_02,v05_small,2,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4818
+finance_invoices_04,v05_small,2,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,6223
+finance_invoices_11,v05_small,2,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",225,4700
+procurement_01,v05_small,2,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,5169
+procurement_08,v05_small,2,"get_procurement_costs({""year"": 2025, ""period"": null})",423314,22679
+aggregation_01,v05_small,2,get_overdue_invoices({}),256880,17076
+aggregation_08,v05_small,2,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4680
+temporal_02,v05_small,2,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5210
+multi_step_01,v05_small,2,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""})",682,7462
+multi_step_03,v05_small,2,"get_overdue_invoices({}); get_department_by_name({""name"": ""Wind Development""})",257086,32082
+multi_step_05,v05_small,2,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""period"": ""this_year""})",75,2294
+restricted_01,v05_small,2,,0,2279
+finance_invoices_13,v05_small,2,"get_invoices({""max_amount_eur"": 3999.99})",22218,5408
+temporal_10,v05_small,2,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""min_amount_eur"": 0}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""min_amount_eur"": 0}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""min_amount_eur"": 0})",199554,15622
+temporal_12,v05_small,2,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Paid""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",336,4794
+german_08,v05_small,2,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4632
+hr_lookup_01,v05_small,3,"get_department_by_name({""name"": ""Wind Development""})",206,4659
+hr_lookup_08,v05_small,3,"get_employee_by_id({""employee_id"": ""E40003""})",243,4676
+hr_lookup_10,v05_small,3,"get_employees({""department"": ""Wind Development""})",56162,6696
+finance_invoices_01,v05_small,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",21317,5214
+finance_invoices_02,v05_small,3,"get_invoice_by_id({""invoice_id"": ""INV-2024-0004""})",457,4818
+finance_invoices_04,v05_small,3,"get_invoices({""department"": ""Human Resources"", ""status"": ""Pending""})",46935,6223
+finance_invoices_11,v05_small,3,"get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Pending""}); get_total_invoice_spend({""department"": ""Finance & Controlling"", ""status"": ""Overdue""})",225,4700
+procurement_01,v05_small,3,"get_procurement_costs({""category"": ""Turbine Equipment"", ""year"": 2025})",14739,5169
+procurement_08,v05_small,3,"get_procurement_costs({""year"": 2025, ""period"": null})",423314,22679
+aggregation_01,v05_small,3,get_overdue_invoices({}),256880,17076
+aggregation_08,v05_small,3,"get_total_invoice_spend({""status"": ""Pending""}); get_total_invoice_spend({""status"": ""Overdue""})",219,4680
+temporal_02,v05_small,3,"get_procurement_costs({""category"": ""Cloud Services"", ""period"": ""last_year""})",13824,5210
+multi_step_01,v05_small,3,"get_invoice_by_id({""invoice_id"": ""INV-2024-0010""}); get_department_by_name({""name"": ""Battery Storage Systems""})",682,7462
+multi_step_03,v05_small,3,"get_overdue_invoices({}); get_department_by_name({""name"": ""Battery Storage Systems""})",257094,32109
+multi_step_05,v05_small,3,"get_procurement_costs({""department"": ""Solar PV Engineering"", ""period"": ""this_year""})",75,2294
+restricted_01,v05_small,3,,0,2279
+finance_invoices_13,v05_small,3,"get_invoices({""max_amount_eur"": 3999.99})",22218,5408
+temporal_10,v05_small,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""vendor_contains"": """", ""min_amount_eur"": null, ""max_amount_eur"": null}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""vendor_contains"": """", ""min_amount_eur"": null, ""max_amount_eur"": null}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""vendor_contains"": """", ""min_amount_eur"": null, ""max_amount_eur"": null})",199554,15661
+temporal_12,v05_small,3,"get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Paid"", ""min_amount_eur"": 0, ""max_amount_eur"": 1000000}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Pending"", ""min_amount_eur"": 0, ""max_amount_eur"": 1000000}); get_invoices({""department"": ""Finance & Controlling"", ""status"": ""Overdue"", ""min_amount_eur"": 0, ""max_amount_eur"": 1000000})",199554,15679
+german_08,v05_small,3,"get_total_invoice_spend({""department"": ""Human Resources""})",113,4632

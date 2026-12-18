@@ -1,0 +1,33 @@
+# Secrets: never in the build context
+.env
+.env.*
+*.env
+
+# Version control, worktrees, editors
+.git
+.gitignore
+.github
+thesis-v*/
+.vscode
+.idea
+
+# Python caches and test artefacts
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Evaluation material (not needed to run the app)
+results/
+tests/
+docs/
+benchmark/
+data/sap_data_v2x10.json
+
+# Demo UI: Dockerfile.render builds frontend/dist itself
+frontend/node_modules/
+frontend/dist/
